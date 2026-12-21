@@ -1,22 +1,22 @@
 {
   "version": "0.3.1",
   "description": "Single-file QR-based attendance system for classrooms",
-  "homepage": "https://github.com/chaito10/Attendance",
+  "homepage": "https://github.com/charudatta10/Attendance",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/chaito10/Attendance/releases/download/v0.3.1/attendance-v0.3.1-win64.zip",
+      "url": "https://github.com/charudatta10/Attendance/releases/download/v0.3.1/attendance-v0.3.1-win64.zip",
       "hash": "sha256:5a9d40dffcc93bfc5ebd6226c62bc912035c7f04c0590c9d1882bc63282ce5f9"
     }
   },
   "bin": "attendance.exe",
   "checkver": {
-    "github": "https://github.com/chaito10/Attendance"
+    "github": "https://github.com/charudatta10/Attendance"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/chaito10/Attendance/releases/download/v$version/attendance-v$version-win64.zip"
+        "url": "https://github.com/charudatta10/Attendance/releases/download/v$version/attendance-v$version-win64.zip"
       }
     }
   }

@@ -7,13 +7,13 @@ A personal Scoop bucket containing manifests for Windows applications maintained
 Add this bucket:
 
 ```powershell
-scoop bucket add chaito10 https://github.com/chaito10/scoop-bucket
+scoop bucket add charudatta10 https://github.com/charudatta10/scoop-bucket
 ```
 
 Install an application:
 
 ```powershell
-scoop install chaito10/<app>
+scoop install charudatta10/<app>
 ```
 
 Update the bucket:
@@ -25,21 +25,21 @@ scoop update *
 
 ## Available Packages
 
-List all manifests in this bucket:
+List installed packages from this bucket:
 
 ```powershell
-scoop search chaito10/
+scoop list | Where-Object Source -eq "charudatta10"
 ```
 
-Or browse the `bucket/` directory in this repository.
+Browse [available manifests](bucket/). The [archive](archive/) preserves Meshlet, OmniGen and PeerGit because their release URLs returned HTTP 404.
 
 ## Repository Structure
 
 ```text
 bucket/
-├── app1.json
-├── app2.json
-└── ...
+├── attendance.json
+├── fileops.json
+└── licra.json
 ```
 
 Each manifest follows the official Scoop manifest format and contains metadata, download URLs, hashes, and installation instructions.

@@ -35,7 +35,7 @@
     <form id="form">
       <div class="field">
         <label for="owner">Bucket Owner / Repo</label>
-        <input id="owner" placeholder="chaito10/scoop-bucket" required>
+        <input id="owner" placeholder="charudatta10/scoop-bucket" required>
         <div class="hint">GitHub repository that hosts the Scoop bucket</div>
       </div>
       <div class="field">
@@ -64,7 +64,7 @@ const preview = document.getElementById('preview');
 
 repoUrlInput.addEventListener('input', () => {
   const m = repoUrlInput.value.match(/github\.com\/([^/]+)\/([^/]+)/);
-  if (m) preview.innerHTML = 'Will add <span class="repo-preview">' + m[1] + '/' + m[2] + '</span>';
+  if (m) preview.textContent = 'Will add ' + m[1] + '/' + m[2];
   else preview.textContent = '';
 });
 
